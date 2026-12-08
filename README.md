@@ -7,10 +7,11 @@
 <img align="right" alt="Coding" width="350" src="https://www.alura.com.br/artigos/assets/hello-world-em-varias-linguagens/imagem1.gif">
 
 > 🔭 Intern - Honda. <br> 
-> 🔭 Digital Solutions - Bosch. <br> 
-> 🎓 Systems Development - Senai Roberto Mange 2023. <br>
-> 🎓 Computer Technician - ETEC 2020. <br>
+> 🔭 Digital Solutions - Bosch. <br>
 > 🎓 Software Engineer - Estácio. <br>
+> 🎓 Systems Development - Senai Roberto Mange. <br>
+> 🎓 Computer Technician - ETEC. <br>
+
 
 ### • Languages 
 
